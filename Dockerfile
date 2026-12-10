@@ -18,9 +18,9 @@ RUN curl --fail --silent --show-error --location --proto '=https' --proto-redir 
     printf 'AGY_VERSION=%s\nAGY_ARCHIVE_SHA256=%s\nAGY_SOURCE=https://github.com/google-antigravity/antigravity-cli\n' \
       "$AGY_VERSION" "$AGY_SHA256" > /out/agy/provenance.txt && rm /tmp/agy.tar.gz
 FROM golang:1.26-bookworm AS builder
-ARG CPA_COMMIT=44c9b4e06f50259502dde8ff106c9614b35180b4
+ARG CPA_COMMIT=8aaf875c8dddf577d47f57b01206bdffa255ddbb
 ARG PLUGIN_COMMIT=ef1257ffeae80508a6001c50878388cba4db6f08
-ARG CPA_VERSION=v8.1.19
+ARG CPA_VERSION=v8.1.20
 ARG PLUGIN_VERSION=v0.5.0
 ENV CGO_ENABLED=1 GOTOOLCHAIN=local
 RUN apt-get update && apt-get install -y --no-install-recommends build-essential git python3 ca-certificates && rm -rf /var/lib/apt/lists/*
