@@ -2,8 +2,8 @@
   "schema": 1,
   "cpa": {
     "repository": "router-for-me/CLIProxyAPI",
-    "version": "v8.1.23",
-    "commit": "60c4f9a7395c20c140d244740a766158137efbae"
+    "version": "v8.1.25",
+    "commit": "4481f79016da72643d06e06989b570cef92de95e"
   },
   "plugin": {
     "repository": "adeebahmad01/cliproxy-antigravity",
