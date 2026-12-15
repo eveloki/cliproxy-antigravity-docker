@@ -82,3 +82,11 @@ UID/GID/权限及其他文件的原始字节，仅允许该 Codex JSON 的空白
   replaces self routing with model registration per enabled account. Automatic publishing
   selects stable plugin versions below v0.6.0 pending migration support and continues to
   track CPA stable releases independently.
+
+## Official CLI update (2026-12-15)
+
+- Pin official [1.5.30](https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.30),
+  Linux x64 SHA256 `716f4af3c71492cb6b42a71bce39cce7f861c301f6919ba5348c295adb036060`.
+- The archive digest matched the release. The CLI ran as a non-root user without network
+  access and exposed the plugin's expected print, model, effort, and conversation flags.
+  This local check did not use Google credentials or execute inference.

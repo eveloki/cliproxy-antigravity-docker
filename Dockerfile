@@ -1,8 +1,8 @@
 # syntax=docker/dockerfile:1
 # Personal stable distribution. Fixed official CLI; no account is baked in.
 FROM debian:bookworm-slim AS agy-builder
-ARG AGY_VERSION=1.5.17
-ARG AGY_SHA256=6304b4f592ae97e59231cfb1b365ee29c155750c9a881f0cc8efe5f5281077cf
+ARG AGY_VERSION=1.5.30
+ARG AGY_SHA256=716f4af3c71492cb6b42a71bce39cce7f861c301f6919ba5348c295adb036060
 ARG TARGETARCH
 RUN test "$TARGETARCH" = amd64 && \
     apt-get update && apt-get install -y --no-install-recommends ca-certificates curl && \
