@@ -103,7 +103,8 @@ assert Path('/CLIProxyAPI/data/existing.db').read_text() == 'existing data\n'
 Path('/CLIProxyAPI/plugins/writable.txt').write_text('plugin store can write here')
 Path('/CLIProxyAPI/data/persisted.db').write_text('plugin data survives')
 assert Path('/CLIProxyAPI/logs/main.log').is_file()
-request = urllib.request.Request('http://127.0.0.1:8317/v0/management/auth-files',
+# CPA 8.2 removed the built-in v0 routes; v8 is also supported by 8.1.44.
+request = urllib.request.Request('http://127.0.0.1:8317/v8/management/credentials',
     headers={'Authorization': 'Bearer compat-management'})
 with urllib.request.urlopen(request, timeout=10) as response:
     versions = dict(line.split('=', 1) for line in Path('/opt/cliproxy/upstream-versions.txt').read_text().splitlines() if '=' in line)
